@@ -1,0 +1,21 @@
+body {
+  background-color: #f4f6f9;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+.card {
+  border: 0;
+  border-radius: 12px;
+}
+
+#errorBox {
+  font-weight: 600;
+}
+
+.student-item {
+  border-right: 4px solid #0d6efd;
+}
+
+.report-item {
+  border-right: 4px solid #ffc107;
+}
